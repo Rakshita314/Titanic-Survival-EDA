@@ -1,0 +1,4 @@
+age_group,total_passengers,survived_passengers,survival_rate
+Under 18,113,61,53.98230088495575
+18 to 59,752,274,36.43617021276596
+60 and above,26,7,26.923076923076923
